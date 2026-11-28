@@ -194,7 +194,7 @@ In the following stage, the effects of the random byte-writing operation perform
 ---
 
 <p align="center">
-<img src="../Images/9.png" width="900">
+<img src="../Images/9.1.png" width="900">
 </p>
 
 <p align="center">
@@ -378,7 +378,7 @@ The function seeks to the beginning of the file and writes 16 bytes of data loca
 ---
 
 <p align="center">
-<img src="../Images/21.png" width="900">
+<img src="../Images/21.1.png" width="900">
 </p>
 
 <p align="center">
@@ -445,7 +445,7 @@ Both samples call the `sub_401F40`, `sub_402E40`, and `sub_402F30` functions, wh
 ## Dynamic Analysis
 
 <p align="center">
-<img src="../Images/25.png" width="900">
+<img src="../Images/25.1.png" width="900">
 </p>
 
 <p align="center">
@@ -457,7 +457,7 @@ The code of the `sub_403A90` and `sub_403A30` functions is identical. Both funct
 ---
 
 <p align="center">
-<img src="../Images/27.png" width="900">
+<img src="../Images/27.1.png" width="900">
 </p>
 
 <p align="center">
@@ -469,7 +469,7 @@ Directory contents are enumerated using the `FindFirstFileW` and `FindNextFileW`
 ---
 
 <p align="center">
-<img src="../Images/28.png" width="900">
+<img src="../Images/28.1.png" width="900">
 </p>
 
 <p align="center">
@@ -496,5 +496,6 @@ In this sample, the malware opens the access token of the current process and at
 
 | Execution | Persistence | Defense Evasion | Credential Access | Discovery | Collection | Command & Control | Exfiltration | Impact |
 |---|---|---|---|---|---|---|---|---|
-| Native API (**T1106**) | — | Impair Defenses: Disable or Modify Tools (**T1562.001**) | — | File and Directory Discovery (**T1083**) | — | — | — | Data Destruction (**T1485**) |
-| Command and Scripting Interpreter: PowerShell (**T1059.001**) | — | — | — | System Information Discovery (**T1082**) | — | — | — | System Shutdown/Reboot (**T1529**) |
+| Native API (**T1106**) | — | Masquerading (**T1036**) | — | File and Directory Discovery (**T1083**) | — | — | — | Data Destruction (**T1485**) |
+| Command and Scripting Interpreter: PowerShell (**T1059.001**) | — | Selective Exclusion (**T1679**) | — | Local Storage Discovery (**T1680**) | — | — | — | System Shutdown/Reboot (**T1529**) |
+| — | — | Delay Execution (**T1678**) | — | Peripheral Device Discovery (**T1120**) | — | — | — | — |
