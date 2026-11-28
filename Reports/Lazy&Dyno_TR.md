@@ -497,5 +497,8 @@ Bu örnekte zararlı, mevcut işlemin erişim belirtecini açarak `SeShutdownPri
 
 | Execution | Persistence | Defense Evasion | Credential Access | Discovery | Collection | Command & Control | Exfiltration | Impact |
 |---|---|---|---|---|---|---|---|---|
-| Native API (**T1106**) | — | Impair Defenses: Disable or Modify Tools (**T1562.001**) | — | File and Directory Discovery (**T1083**) | — | — | — | Data Destruction (**T1485**) |
-| Command and Scripting Interpreter: PowerShell (**T1059.001**) | — | — | — | System Information Discovery (**T1082**) | — | — | — | System Shutdown/Reboot (**T1529**) |
+| Native API (**T1106**) | — | Masquerading (**T1036**) | — | File and Directory Discovery (**T1083**) | — | — | — | Data Destruction (**T1485**) |
+| Command and Scripting Interpreter: PowerShell (**T1059.001**) | — | Selective Exclusion (**T1679**) | — | Local Storage Discovery (**T1680**) | — | — | — | System Shutdown/Reboot (**T1529**) |
+| — | — | Delay Execution (**T1678**) | — | Peripheral Device Discovery (**T1120**) | — | — | — | — |
+
+---
