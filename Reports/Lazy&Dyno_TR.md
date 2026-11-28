@@ -4,7 +4,7 @@
 > Bu depo yalnızca zararlı yazılım analizi, tersine mühendislik araştırmaları ve eğitim amaçlı kullanılmaktadır. Zararlı yazılım örnekleri izole edilmiş laboratuvar ortamında incelenmiştir.
 
 <p align="center">
-  <img src="Images/Kapak.png" width="1000">
+  <img src="../Images/Kapak.png" width="1000">
 </p>
 
 <h1 align="center">LazyWiper & DynoWiper Teknik Analiz Raporu</h1>
@@ -56,7 +56,7 @@ Bu rapor kapsamında `LazyWiper` ve `DynoWiper` örnekleri statik analiz, dinami
 ## Statik Analiz
 
 <p align="center">
-<img src="Images/1.png" width="900">
+<img src="../Images/1.png" width="900">
 </p>
 
 <p align="center">
@@ -68,7 +68,7 @@ Analiz edilen ilk örnek `LazyWiper` zararlısına ait olan powershell betiğidi
 ---
 
 <p align="center">
-<img src="Images/2.png" width="900">
+<img src="../Images/2.png" width="900">
 </p>
 
 <p align="center">
@@ -82,7 +82,7 @@ Sınıf içerisinde bulunan `WriteRandomBytes` metodu, parametre olarak aldığ�
 ---
 
 <p align="center">
-<img src="Images/3.png" width="900">
+<img src="../Images/3.png" width="900">
 </p>
 
 <p align="center">
@@ -96,7 +96,7 @@ C# kodunun PowerShell ortamına yüklenmesinin ardından `Set-MpPreference -Disa
 ---
 
 <p align="center">
-<img src="Images/4.png" width="900">
+<img src="../Images/4.png" width="900">
 </p>
 
 <p align="center">
@@ -114,7 +114,7 @@ Her iki değişken üzerinde `Contains("pe-dc")` kontrolü gerçekleştirilmekte
 ---
 
 <p align="center">
-<img src="Images/5.png" width="900">
+<img src="../Images/5.png" width="900">
 </p>
 
 <p align="center">
@@ -138,7 +138,7 @@ Bu yapı sonucunda betik kullanıcı profillerini, sistemdeki diğer yerel sabit
 ---
 
 <p align="center">
-<img src="Images/6.png" width="900">
+<img src="../Images/6.png" width="900">
 </p>
 
 <p align="center">
@@ -166,7 +166,7 @@ Dosya uzantılarının bu şekilde geniş tutulması, zararlı yazılımın yaln
 ---
 
 <p align="center">
-<img src="Images/7.png" width="900">
+<img src="../Images/7.png" width="900">
 </p>
 
 <p align="center">
@@ -180,7 +180,7 @@ Bulunan dosyalar `try-catch` bloğunda işlenmekte ve `Get-Random` ile dört kar
 ---
 
 <p align="center">
-<img src="Images/8.png" width="900">
+<img src="../Images/8.png" width="900">
 </p>
 
 <p align="center">
@@ -195,7 +195,7 @@ Bir sonraki aşamada C# içerisinde tanımlanan `WriteRandomBytes` metodunun bu 
 
 ---
 <p align="center">
-<img src="Images/9.png" width="900">
+<img src="../Images/9.png" width="900">
 </p>
 
 <p align="center">
@@ -211,7 +211,7 @@ Bu karşılaştırma, zararlının dosyaları yalnızca yeniden adlandırmadığ
 ---
 
 <p align="center">
-<img src="Images/10.png" width="900">
+<img src="../Images/10.png" width="900">
 </p>
 
 <p align="center">
@@ -236,7 +236,7 @@ Analiz kapsamında DynoWiper zararlısına ait dört farklı örnek incelenmişt
 ## Statik Analiz
 
 <p align="center">
-<img src="Images/11.png" width="900">
+<img src="../Images/11.png" width="900">
 </p>
 
 <p align="center">
@@ -250,7 +250,7 @@ Dosya özellikleri üzerinden elde edilen bilgilere göre örneğin dosya boyutu
 ---
 
 <p align="center">
-<img src="Images/12.png" width="900">
+<img src="../Images/12.png" width="900">
 </p>
 
 <p align="center">
@@ -269,7 +269,7 @@ Bu yol, `vagrant` kullanıcı dizini ve proje klasör yapısı, derleme ortamın
 ## Dinamik Analiz
 
 <p align="center">
-<img src="Images/13.png" width="900">
+<img src="../Images/13.png" width="900">
 </p>
 
 <p align="center">
@@ -281,7 +281,7 @@ Fonksiyon, `Mersenne Twister (MT19937)` sayı üretme algoritmasının başlang�
 ---
 
 <p align="center">
-<img src="Images/14.png" width="900">
+<img src="../Images/14.png" width="900">
 </p>
 
 <p align="center">
@@ -293,7 +293,7 @@ Fonksiyon, `Mersenne Twister (MT19937)` sayı üretme algoritmasının başlang�
 ---
 
 <p align="center">
-<img src="Images/15.png" width="900">
+<img src="../Images/15.png" width="900">
 </p>
 
 <p align="center">
@@ -305,7 +305,7 @@ Zararlı `GetLogicalDrives` API'sini kullanarak sistemdeki mantıksal sürücül
 ---
 
 <p align="center">
-<img src="Images/16.png" width="900">
+<img src="../Images/16.png" width="900">
 </p>
 
 <p align="center">
@@ -317,7 +317,7 @@ Zararlı `GetLogicalDrives` API'sini kullanarak sistemdeki mantıksal sürücül
 ---
 
 <p align="center">
-<img src="Images/17.png" width="900">
+<img src="../Images/17.png" width="900">
 </p>
 
 <p align="center">
@@ -329,7 +329,7 @@ Zararlı `GetLogicalDrives` API'sini kullanarak sistemdeki mantıksal sürücül
 ---
 
 <p align="center">
-<img src="Images/18.png" width="900">
+<img src="../Images/18.png" width="900">
 </p>
 
 <p align="center">
@@ -341,7 +341,7 @@ Zararlı yazılım, `C:\` kök dizinini açarak `QueryDirectory` işlemi üzerin
 ---
 
 <p align="center">
-<img src="Images/19.png" width="900">
+<img src="../Images/19.png" width="900">
 </p>
 
 <p align="center">
@@ -365,7 +365,7 @@ Zararlı yazılım, `C:\` kök dizinini açarak `QueryDirectory` işlemi üzerin
 ---
 
 <p align="center">
-<img src="Images/20.png" width="900">
+<img src="../Images/20.png" width="900">
 </p>
 
 <p align="center">
@@ -379,7 +379,7 @@ Dosyanın başlangıç konumuna gidilerek `this + 5000` adresinde bulunan 16 bay
 ---
 
 <p align="center">
-<img src="Images/21.png" width="900">
+<img src="../Images/21.png" width="900">
 </p>
 
 <p align="center">
@@ -391,7 +391,7 @@ Orijinal dosyada okunabilir metin olarak bulunan ilk 32 baytlık bölümün üze
 ---
 
 <p align="center">
-<img src="Images/22.png" width="900">
+<img src="../Images/22.png" width="900">
 </p>
 
 <p align="center">
@@ -420,7 +420,7 @@ Dizin kontrolünün ardından, koşul bloğunun dışında bulunan `DeleteFileW`
 ## Statik Analiz
 
 <p align="center">
-<img src="Images/23.png" width="900">
+<img src="../Images/23.png" width="900">
 </p>
 
 <p align="center">
@@ -432,7 +432,7 @@ Analiz edilen `Dynacom_update.exe` dosyası 32-bit Portable Executable (PE32) fo
 ---
 
 <p align="center">
-<img src="Images/24.png" width="900">
+<img src="../Images/24.png" width="900">
 </p>
 
 <p align="center">
@@ -446,7 +446,7 @@ Her İki Örnek De Benzer İşlevleri Gerçekleştiren `sub_401F40`, `sub_402E40
 ## Dinamik Analiz
 
 <p align="center">
-<img src="Images/25.png" width="900">
+<img src="../Images/25.png" width="900">
 </p>
 
 <p align="center">
@@ -458,7 +458,7 @@ Her İki Örnek De Benzer İşlevleri Gerçekleştiren `sub_401F40`, `sub_402E40
 ---
 
 <p align="center">
-<img src="Images/27.png" width="900">
+<img src="../Images/27.png" width="900">
 </p>
 
 <p align="center">
@@ -470,7 +470,7 @@ Her İki Örnek De Benzer İşlevleri Gerçekleştiren `sub_401F40`, `sub_402E40
 ---
 
 <p align="center">
-<img src="Images/28.png" width="900">
+<img src="../Images/28.png" width="900">
 </p>
 
 <p align="center">
@@ -482,7 +482,7 @@ Her İki Örnek De Benzer İşlevleri Gerçekleştiren `sub_401F40`, `sub_402E40
 ---
 
 <p align="center">
-<img src="Images/29.png" width="900">
+<img src="../Images/29.png" width="900">
 </p>
 
 <p align="center">
